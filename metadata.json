@@ -1,0 +1,5 @@
+{
+  "name": "ZenChat - Реальний час",
+  "description": "Сучасний веб-чат на React з використанням Firebase для авторизації та повідомлень у реальному часі, анімований за допомогою Framer Motion та Particles.js.",
+  "requestFramePermissions": []
+}
